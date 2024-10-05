@@ -1,4 +1,4 @@
-# This section deals with creating your first window with WinGui2.
+This section deals with creating your first window with WinGui2.
 The Full Code Sample is Shown below:
 
 ```#include<WinGuiLib.h>
@@ -34,4 +34,6 @@ The Handler Function is the function that recieves all messages from the system 
 
 free() is called at the end of execution so that a memory leak does not happen
 
- 
+### STYLE defintion
+
+the last parameter of a STYLE struct is whether the window should be painted by default or not as said above.this feature is present so that things like graphics libraries or complex painting routines can be implemented without causing artifacts and glitching due to two paint cycles occurring.
